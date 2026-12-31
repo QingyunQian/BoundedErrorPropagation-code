@@ -1,0 +1,8 @@
+Both seed codes, kernel and triple occupations passed.
+r=1, N_slot=225, sequential seed depth=130, conversion CNOTs=159, slots=2146
+Checked 2147 boundaries including the closing copy.
+Slots with 0, 1, 2 erased inner blocks: [318, 1822, 6].
+Erasure syndrome ranks, both incident layer intersections, and the weight-three coordinate Z passed.
+No nontrivial logical on any two native parts at r=1. Together with the Z triple, every partition has distance 3.
+Every weight-1 or weight-2 Pauli is detected or trivial. Closing logical X and Z are exchanged modulo phase and checks.
+528 wall layouts checked on open and periodic axes.
