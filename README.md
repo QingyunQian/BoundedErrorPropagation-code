@@ -5,8 +5,6 @@ Official companion verification code, exact minimum-weight trace data, and finit
 > **Universal Logical Gates with Bounded Error Propagation in Stabilizer Codes**  
 > Qingyun Qian, Xiao Huang, Xiang Hao, Yueheng Shi, Yixiong Chen, and Alan Yuille (2026)
 
-- **Repository**: [https://github.com/QingyunQian/BoundedErrorPropagation-code](https://github.com/QingyunQian/BoundedErrorPropagation-code)
-
 All theorems in the manuscript are proved analytically. This repository provides the exact data plotted in Figs. 2(c) and 2(d), standalone Python 3 (standard library only) scripts that regenerate those data and audit the finite combinatorics of the construction and spatial cleaning grids, recorded verification outputs, and an automated reproducibility test suite.
 
 ## Key Highlights
