@@ -3,7 +3,7 @@
 Companion code and data for the manuscript:
 
 > **Universal Logical Gates with Bounded Error Propagation in Stabilizer Codes**
-> Qingyun Qian, Xiao Huang, Xiang Hao, Yueheng Shi, and Yixiong Chen
+> Qingyun Qian, Xiao Huang, Xiang Hao, Yueheng Shi, Yixiong Chen, and Alan Yuille
 
 All theorems in the paper are proved analytically. This repository provides the exact weight data plotted in Fig. 2 and standalone Python 3 (standard library only) scripts that reproduce Fig. 2 and perform independent finite consistency checks.
 
