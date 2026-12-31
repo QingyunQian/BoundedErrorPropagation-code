@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+title: "BoundedErrorPropagation-code: Companion Code and Data for Universal Logical Gates with Bounded Error Propagation in Stabilizer Codes"
+message: "If you use this code or accompanying data, please cite our manuscript."
+type: software
+authors:
+  - family-names: Qian
+    given-names: Qingyun
+    affiliation: "The Hong Kong University of Science and Technology (Guangzhou)"
+  - family-names: Huang
+    given-names: Xiao
+    affiliation: "Department of Chemistry, Duke University"
+  - family-names: Hao
+    given-names: Xiang
+    affiliation: "School of Physical Science and Technology, Suzhou University of Science and Technology; Pacific Institute of Theoretical Physics, University of British Columbia"
+  - family-names: Shi
+    given-names: Yueheng
+    affiliation: "Department of Applied Physics, Stanford University"
+  - family-names: Chen
+    given-names: Yixiong
+    affiliation: "Department of Computer Science, Johns Hopkins University"
+  - family-names: Yuille
+    given-names: Alan
+    affiliation: "Department of Computer Science, Johns Hopkins University"
+license: Apache-2.0
+version: "1.0.0"
+date-released: "2026-12-31"
+repository-code: "https://github.com/QingyunQian/BoundedErrorPropagation-code"
+keywords:
+  - quantum error correction
+  - stabilizer codes
+  - logical gates
+  - bounded error propagation
+  - disjointness
+  - fault-tolerant quantum computing
